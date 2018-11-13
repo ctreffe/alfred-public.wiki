@@ -1,3 +1,4 @@
+<!-- --- title: My page title -->
 # Installing Alfred on Windows
 
 1. Download the latest version of Python 2.7 from [here](https://www.python.org/downloads/windows/).
