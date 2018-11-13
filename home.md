@@ -4,10 +4,6 @@ Welcome to the alfred-public wiki!
 
 [[FAQs]]
 
-[[reference section]]
+[[Element-Reference]]
 
-[[tutorial section]]
-
-known [[bugs and issues]]
-
-[[roadmap]]
+[[Experiment-Guide]]
