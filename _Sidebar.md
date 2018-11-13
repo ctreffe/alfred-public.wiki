@@ -1,4 +1,4 @@
 [[Installation Guide|Installation]] <br>
 [[FAQs]] <br>
-[[Element-Reference]] <br>
-[[Experiment-Guide]]
+[[Element Reference|Element-Reference]] <br>
+[[Experiment Guide|Experiment-Guide]]
