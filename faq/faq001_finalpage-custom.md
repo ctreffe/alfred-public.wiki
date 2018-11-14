@@ -1,4 +1,4 @@
-### How can I customize the final page of my Alfred experiment?
+# How can I customize the final page of my Alfred experiment?
 
 1. Design a page just as you would for any normal page of your experiment. Let's say this page is called `p_fin`.
 2. Add the command `exp.questionController.appendItemToFinishQuestionGroup(p_fin)` at the end of the method definition of `generate_experiment` in Section 4 of your experiment. If your page has a different name, make sure to enter the correct name instead of `p_fin`.

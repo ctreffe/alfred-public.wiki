@@ -1,4 +1,4 @@
-### Server at [server] reports wire version 0, but this version of PyMongo requires at least 2 (MongoDB 2.6)
+# Server at [server] reports wire version 0, but this version of PyMongo requires at least 2 (MongoDB 2.6)
 
 
 
