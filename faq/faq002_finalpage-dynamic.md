@@ -1,4 +1,4 @@
-# How can I define different final pages for my Alfred experiment, depending e.g. on the answers of participants to specific questions?
+### How can I define different final pages for my Alfred experiment, depending e.g. on the answers of participants to specific questions?
 
 If you already know how to create dynamic content in Alfred, this one is quite straightforward:
 
