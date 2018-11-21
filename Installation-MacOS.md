@@ -15,6 +15,8 @@ It should look like this:
 ```bash
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
+**Attention**: You might be asked to install the Xcode command line tools. The installation process will be started automatically and before you can proceed to install the Alfred dependencies the command line tools must be installed.
+
 4. Install the latest version of **Python 2.7** and some **required packages** by executing the following commands in terminal:
 ```bash
 brew install python@2
