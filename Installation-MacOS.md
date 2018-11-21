@@ -34,7 +34,7 @@ brew install qt-webkit@2.3
 ```
 (**Note**: Currently, there is no other way to install Alfred on your Mac but to use qt4 and qt-webkit 2.3 in spite of potential security issues. Were are working on a solution.)
 
-6. Update the **pip** package, install **pyside 1.2.2**, update the **setuptools** and install the package *virtualenv** by executing the following commands in terminal:
+6. Update the **pip** package, install **pyside 1.2.2**, update the **setuptools** and install the package **virtualenv** by executing the following commands in terminal:
 ```bash
 pip install -U pip
 pip install pyside==1.2.2
