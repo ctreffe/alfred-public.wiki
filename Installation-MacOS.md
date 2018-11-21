@@ -2,8 +2,10 @@
 
 1. Install **Xcode** from the AppStore. <br>
 (*Note: This is a big download (~6.5 GB) that can take a while even with a fast internet connection.*)
+
 ![Xcode-icon](http://www.the-experimenter.com/content/alfred/img/installation/xcode_store.jpg)
 ![Xcode-Installation](http://www.the-experimenter.com/content/alfred/img/installation/xcode_license_agreement.jpg)
+
 2. Open the **terminal** app. You can find it by typing "terminal" into your spotlight search. <br>
 It should look like this:
 
