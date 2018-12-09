@@ -1,6 +1,11 @@
 # How can I dynamically control the display of whole pages?
 
-There are two major ways to do this: 1) Use a filter function and a simple switch at the end of Section 4, 2) Define a custom class with a switch in the method `onHidingWidget()`. Feel free to use the option that seems more straightforward to you.
+There are two major ways to do this: 
+
+1. Use a filter function and a simple switch at the end of Section 4
+1. Define a custom class with a switch in the method `onHidingWidget()`
+
+Feel free to use the option that seems more straightforward to you.
 
 # 1) Using a filter function
 
