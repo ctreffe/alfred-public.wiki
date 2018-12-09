@@ -6,7 +6,7 @@ There are two major ways to do this: 1) Use a filter function and a simple switc
 
 Download minimal example: [script.py](http://the-experimenter.com/content/alfred/minimal_examples/faq004b/script.py)
 
-In Section 2 of your `script.py`, you can define * filter functions * that return `True` or `False`. These functions allow you to toggle the display of question groups at the end of Section 4 using the command `questionGroup.setShouldBeShownFilterFunction(function)`, where `questionGroup` is a placeholder for the name of your question group and `function` is a placeholder for the name of your function.
+In Section 2 of your `script.py`, you can define *filter functions* that return `True` or `False`. These functions allow you to toggle the display of question groups at the end of Section 4 using the command `questionGroup.setShouldBeShownFilterFunction(function)`, where `questionGroup` is a placeholder for the name of your question group and `function` is a placeholder for the name of your function.
 
 In the example below, the display of Page 2 is toggled depending on the answer to the question `p1_mc` on Page 1. We define two filter functions: One that returns `True` of the answer is "1" and `False` otherwise, and one that returns `True` when the answer is "2" and `False` otherwise.
 
