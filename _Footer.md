@@ -1,1 +1,1 @@
-If you have trouble getting your code to work, you contact our support via <alfred@psych.uni-goettingen.de>. Please make sure to test your code diligently before asking for help.
+If you have trouble getting your code to work, you can contact our support via <alfred@psych.uni-goettingen.de>. Please make sure to test your code diligently before asking for help.
