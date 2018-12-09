@@ -4,7 +4,7 @@ There are two major ways to do this: 1) Use a filter function and a simple switc
 
 # 1) Using a filter function
 
-Download minimal example: [script.py](http: // the - experimenter.com / content / alfred / minimal_examples / faq004b / script.py)
+Download minimal example: [script.py](http://the-experimenter.com/content/alfred/minimal_examples/faq004b/script.py)
 
 In Section 2 of your `script.py`, you can define * filter functions * that return `True` or `False`. These functions allow you to toggle the display of question groups at the end of Section 4 using the command `questionGroup.setShouldBeShownFilterFunction(function)`, where `questionGroup` is a placeholder for the name of your question group and `function` is a placeholder for the name of your function.
 
@@ -97,11 +97,11 @@ generate_experiment=Script().generate_experiment
 
 # 2) Using a custom class with onHidingWidget
 
-Download minimal example: [script.py](http: // the - experimenter.com / content / alfred / minimal_examples / faq004a / script.py)
+Download minimal example: [script.py](http://the-experimenter.com/content/alfred/minimal_examples/faq004a/script.py)
 
 You can define a custom class in Section 3 that works as a switch. The trick is to define the method `onHidingWidget`, which contains code that gets run when the page is closed. Depending on previous answers, you can use this method to append customized compositions of the rest of the experiment. This flowchart illustrates the process:
 
-![Custom Class Flowchart](http: // www.the - experimenter.com / content / alfred / img / faq004 - customclass - diagram.png)
+![Custom Class Flowchart](http://www.the-experimenter.com/content/alfred/img/faq004-customclass-diagram.png)
 
 
 This is what the Sections 3 and 4 of your `scipt.py` would look like when you use this solution.
