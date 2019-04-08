@@ -1,7 +1,7 @@
 # Frequently Asked Questions
 
 ## Setting Up Alfred
-1. [[How do I correctly tell Alfred about the login data for my MongoDB?|faq_005_db_login_data]]
+1. [[How do I correctly tell Alfred about the login data for my MongoDB?|faq005_db_login_data]]
 
 ## Programming Questions
 1. [[How can I customize the final page of my Alfred experiment?|faq001_finalpage-custom]]
