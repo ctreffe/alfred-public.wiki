@@ -1,5 +1,8 @@
 # Frequently Asked Questions
 
+## What's New in Alfred 3?
+1. [[What's New in Alfred 3?|whats_new_alfred3]]
+
 ## Setting Up Alfred
 1. [[How do I correctly set the login data for my MongoDB in Alfred?|faq005_db_login_data]]
 1. [[How can I use SSL-encryption for transferring experimental data to my MongoDB?|faq006_enabling_ssl]]
