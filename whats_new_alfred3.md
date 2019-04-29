@@ -31,6 +31,8 @@ We completed a major overhaul of our naming system in order to follow the most r
 - `lowerCamelCase` becomes `underscore_case`. The remaining changes reflect our effort to adhere to the *Python Enhancement Proposal* ([PEP - click for more info](https://www.python.org/dev/peps/pep-0008/)) by switching from `lowerCamelCase` (starting a new word in function or variable names with a capital letter) to `underscore_case` (separating words in function or variable names with an underscore). **ATTENTION: This change affects almost every function call!**
 - The experiment metadata variables `expName`, `expVersion` and `expType` are now writtten as `EXP_NAME`, `EXP_VERSION` and `EXP_TYPE` in order to reflect their importance and their status as constants.
 
+An overview of all changed names can be found here: [[Overview of all changed names|names_changelog]]
+
 ### New way to deal with browser commands (forward, backward, refresh) in web experiments
 
 In web experiments, subjects used to be able to cause trouble by using the browser controls (forward, backward, refresh) instead of the experiment controls at the bottom of the page to move through an experiment. In some cases, this could render the subject's data unusable.
