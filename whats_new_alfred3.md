@@ -14,7 +14,8 @@ Quite a lot actually. Let's dive in!
 
 This is a major change. Python 2.7 will retire on January 1, 2020, so we made the change to the future in time. Your Alfred code will now follow the state of the art of Python. Let's take a closer look at what the upgrade to Python 3 means.
 
-- **All strings in Python 3.7 are unicode by default.** In Python 2.7, strings with umlauts like ä, ö or ü needed to be preceded by a u to turn them into unicode-strings: `u"Example strüng."`. Otherwise, the code would not work. This often lead to unnecessary errors and is not necessary anymore. 
+- **All strings in Python 3 are unicode by default.** In Python 2.7, strings with umlauts like ä, ö or ü needed to be preceded by a u to turn them into unicode-strings: `u"Example strüng."`. Otherwise, the code would not work. This often lead to unnecessary errors and is not necessary anymore. 
+
 - **Printing works a little differently**. You used to be able to print output to the console with a command like `print "this string"`. This syntax is now deprecated and will throw errors. From now on, you need to use the print statement like any normal function: `print("this string")`.
 - **Integer division works differently**. In Python 2.7, if you divided one integer by another, Python would execute modulo division: `3 / 2 = 1`. In Python 3, normal integer division will work as expected: `3 / 2 = 1.5`. For modulo division, you can use a double slash: `3 // 2 = 1`.
 - A more detailed overview can be found here: [https://docs.python.org/3.0/whatsnew/3.0.html](https://docs.python.org/3.0/whatsnew/3.0.html)
