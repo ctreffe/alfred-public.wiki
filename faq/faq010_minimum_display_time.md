@@ -1,5 +1,7 @@
 # How can I disable the "continue" button for a short period of time, when a subject enters a new page?
 
+**Important**: This page uses the new terminology from Alfred 3 (See [[general changelog|whats_new_alfred3]] and [[overview of changed terms|names_changelog]])
+
 Fortunately this is quite easy. Just add two paramters(defines the minimal amount of time that a su) and to the initialization of your `WebCompositePage()`:
 - `minimum_display_time` defines the minimal amount of time that a page needs to be opne before a subject can click "continue"
 - `minimum_display_time_msg` defines the message that is shown if a subject clicks on "continue" before the minimum display time is up.

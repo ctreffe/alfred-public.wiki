@@ -1,5 +1,7 @@
 # When closing the last page of a finished experiment, I get a warning about potential data loss. How can I disable this warning?
 
+**Important**: This page uses the new terminology from Alfred 3 (See [[general changelog|whats_new_alfred3]] and [[overview of changed terms|names_changelog]])
+
 If you get an unnecessary warning like this at the end of an experiment, you can use the custom class ExitEnabler. It works like this:
 
 In Section 3 of your script.py, define the ExitEnabler:
