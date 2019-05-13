@@ -12,3 +12,4 @@
 1. [[How can I set timelimit for a page?|faq008_auto_forward]]
 1. [[When closing the last page of a finished experiment, I get a warning about potential data loss. How can I disable this warning?|faq009_exit_enabler]]
 1. [[How can I disable the "continue" button for a short period of time, when a subject enters a new page?|faq010_minimum_display_time]]
+1. [[How can I randomize the order of pages in a section for every participant?|faq011_randomize_pages]]
